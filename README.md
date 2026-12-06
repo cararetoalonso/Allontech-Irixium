@@ -10,9 +10,37 @@ A unified desktop experience for KDE Plasma, inspired by classic UNIX workstatio
 
 ## Desktop Experience
 
-Irixium and Irixium Night are two complementary visual environments sharing the same geometry, visual identity and design philosophy.
+Two complementary visual environments sharing the same geometry, visual identity and design philosophy.
+
+| Irixium — Day | Irixium — Night |
+| :---: | :---: |
+| ![Irixium Day desktop](screenshots/irixium-day.png) | ![Irixium Night desktop](screenshots/irixium-night.png) |
 
 ## From Boot to Desktop
+
+A consistent visual identity across the system, from startup to the desktop.
+
+### GRUB — Boot Manager
+
+| Day | Night |
+| :---: | :---: |
+| ![GRUB Day preview](screenshots/grub-day.png) | ![GRUB Night preview](screenshots/grub-night.png) |
+
+### Plymouth — Boot Animation
+
+<p align="center">
+  <img src="screenshots/plymouth-day.gif" alt="Irixium Day Plymouth boot animation" width="800">
+</p>
+
+### SDDM — Login Manager
+
+| Day | Night |
+| :---: | :---: |
+| ![SDDM Day preview](screenshots/sddm-day.png) | ![SDDM Night preview](screenshots/sddm-night.png) |
+
+*Desktop screenshots are captured from a working environment. GRUB and SDDM images are rendered theme previews. The Plymouth animation is a recorded demonstration with simulated boot messages.*
+
+## Features
 
 - Classic UNIX-inspired visual identity.
 - Integrated day and night themes.
@@ -21,13 +49,11 @@ Irixium and Irixium Night are two complementary visual environments sharing the 
 - GRUB, Plymouth, SDDM and lock screen integration.
 - System-wide wallpaper synchronization.
 
-## Gallery
-
-Desktop screenshots, GRUB and SDDM theme previews, and an animated Plymouth demonstration have been prepared for the gallery. Images will be added after asset and publication-rights review.
-
 ## Project Status
 
 Currently under active development on Arch Linux and KDE Plasma 6. Installation packages, restoration workflows, documentation and licensing information are not yet available for public distribution.
+
+Third-party visual assets remain subject to their respective licenses; publication rights review is pending.
 
 ---
 
